@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/portafolio.css">
+        <link rel="icon" href="imágenes/logo-negro.png" type="image/png">
+        <title>Portafolio</title>
+    </head>
+    <body>
+        <header>
+            <img class="logo" src="imágenes/logo-sinfondo.png" alt="Logo">
+            <div class="textos-header">
+                <h1 class="nombre">Rubén Colet</h1>
+                <h2 class="subtitulo">Informático</h2>
+            </div>
+            <nav>
+                <a class="enlace-superior" href="#quien_soy">¿Quién soy?</a>
+                <a class="enlace-superior" href="#habilidades">Habilidades/Aficiones</a>
+                <a class="enlace-superior" href="#contactar">Contactar conmigo</a>
+            </nav>
+        </header>
+        <main>
+            <section id="quien_soy">
+                <div class="dividir">
+                    <h1>¿Quién soy?</h1>
+                    <p>Soy un estudiante de informática que actualmente cursa un Grado Superior, después de
+                        haber completado con éxito un Grado Medio en la misma rama. Mi interés por la tecnología
+                        empezó desde pequeño, y con el tiempo se ha convertido en una motivación constante por
+                        aprender y mejorar. Gracias a mi formación previa, ya cuento con una base sólida en
+                        programación, redes y sistemas, y ahora busco profundizar en áreas más avanzadas para
+                        seguir creciendo tanto a nivel académico como profesional. Me considero una persona
+                        curiosa, responsable y con muchas ganas de afrontar nuevos retos dentro del mundo
+                        tecnológico. Además, disfruto investigando nuevas herramientas y lenguajes que me ayuden
+                        a ampliar mis conocimientos. Mi objetivo es seguir formándome para convertirme en un
+                        profesional capaz de aportar soluciones eficientes y creativas.</p>
+                </div>
+                <img class="foto" src="imágenes/Desconocido.webp" alt="Cara">
+            </section>
+            <section id="habilidades">
+                <div class="dividir2">
+                    <h1>Habilidades</h1>
+                    <ul>
+                        <li>Comunicación efectiva</li>
+                        <li>Trabajo en equipo</li>
+                        <li>Creatividad</li>
+                        <li>Adaptabilidad</li>
+                        <li>Nada relacionado con la informática</li>
+                    </ul>
+                </div>
+                <div class="dividir2">
+                    <h1>Aficiones</h1>
+                    <ul>
+                        <li>Escuchar y descubrir música nueva</li>
+                        <li>Diseño y modelado 3D</li>
+                        <li>Programar pequeños proyectos personales</li>
+                        <li>Jugar videojuegos y analizarlos desde el lado técnico</li>
+                        <li>Aprender sobre hardware y montar equipos</li>
+                    </ul>
+                </div>
+            </section>
+            <section id="contactar">
+                <h1>Contactar conmigo</h1>
+                <p>Para contactar conmigo rellene este formulario o mandeme un mensaje a cualquiera de los siguientes enlaces:</p>
+                <div class="dividir3">
+                    <form action="">
+                        <fieldset>
+                            <legend>Datos:</legend>
+                            <label for="nombre">Nombre: </label>
+                            <input type="text" name="nombre" id="nombre" placeholder="Introduzca su nombre" required>
+                            <label for="apellidos">Apellidos: </label>
+                            <input type="text" name="apellidos" id="apellidos" placeholder="Introduzca sus apellidos" required>
+                            <label for="correo">Correo electrónico: </label>
+                            <input type="email" name="correo" id="correo" placeholder="Introduzca su correo electrónico" required>
+                            <label for="comentario">Comentario: </label>
+                            <textarea name="comentario" id="comentario" placeholder="Introduzca un comentario" rows="4" required></textarea>
+                            <label for="respuesta">Como conociste este portafolio: </label>
+                            <p class="pregunta"><input type="radio" name="respuesta" id="encontrar" value="encontrar">Me lo encontré buscando</p>
+                            <p class="pregunta"><input type="radio" name="respuesta" id="recomendar" value="recomendar">Me lo recomendaron</p>
+                            <p class="pregunta"><input type="radio" name="respuesta" id="otro" value="otro">Otro</p>
+                            <div class="botones">
+                                <button type="submit">Enviar</button>
+                                <button type="reset">Borrar</button>
+                            </div>
+                        </fieldset>
+                    </form>
+                    <table>
+                        <tr>
+                            <th colspan="2">Mis datos</th>
+                        </tr>
+                        <tr>
+                            <td>Correo</td>
+                            <td><a class="enlace-inferior" href="https://workspace.google.com/intl/es/gmail/">correo.random@gmail.com</a></td>
+                        </tr>
+                        <tr>
+                            <td>Instagram</td>
+                            <td><a class="enlace-inferior" href="https://www.instagram.com/">insta_random</a></td>
+                        </tr>
+                        <tr>
+                            <td>Twitter</td>
+                            <td><a class="enlace-inferior" href="https://x.com/?lang=es">twitter_random</a></td>
+                        </tr>
+                        <tr>
+                            <td>Facebook</td>
+                            <td><a class="enlace-inferior" href="https://www.facebook.com/?locale=es_ES">facebook_random</a></td>
+                        </tr>
+                        <tr>
+                            <td>Github</td>
+                            <td><a class="enlace-inferior" href="https://github.com/">github_random</a></td>
+                        </tr>
+                        <tr>
+                            <td>Teléfono</td>
+                            <td>111 22 33 44</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>© 2025 Rubén Colet | Todos los derechos reservados | DesCreative Communs</p>
+        </footer>
+    </body>
+</html>
